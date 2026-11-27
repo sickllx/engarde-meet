@@ -4,6 +4,8 @@ Engarde 击剑赛事编排
 
 面向中文版 Windows Engarde 的 Agent Skill，覆盖击剑赛事的建赛、名单导入、赛制设置、小组编排、分组 PDF 导出、比分登记和最终排名。
 
+An Agent Skill for running fencing tournaments in the Chinese Windows edition of Engarde. Create events, import athlete entries, configure competition rules, draw pools, export combined pool lists to PDF, enter bout scores from photos, and view final rankings. Includes a portable Windows launcher that helps desktop automation tools recognize windows and dialogs in older Engarde versions.
+
 ## 能做什么
 
 - 从报名表筛出个人赛组别，按 Engarde 的文本格式导入姓名和代表单位。
